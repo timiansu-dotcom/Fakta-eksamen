@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #013f5a, #02577a, #03738c); /* Smooth blå bakgrunn */
+    background-attachment: fixed; /* Gjør at bakgrunnen ikke scroller */
+    color: #ffffff;
+}
+
+.toptekst {
+    display: flex; /* Sentrerer tittelen */
+    justify-content: center;
+    align-items: center;
+    background-color: #012f40; /* Mørk toppfarge */
+    padding: 25px 0;
+    border-bottom: 4px solid #00c8ff; /* Lys blå linje */
+}
+
+#Overskrift {
+    font-size: 50px;
+    margin: 0;
+    letter-spacing: 2px; /* Litt mer "tech" look */
+    text-transform: uppercase;
+    color: white;
+}
+
+.fakta {
+    width: 60%; /* Sentralisert innholdsboks */
+    margin: 40px auto;
+    background: #ffffff; /* Lys boks på mørk bakgrunn */
+    color: #222;
+    padding: 30px;
+    border-radius: 16px; /* Runde hjørner */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* Skygge rundt boksen */
+    transition: 0.25s ease; /* Smooth hover-animasjon */
+    text-align: center;
+}
+
+.fakta:hover {
+    transform: scale(1.02); /* Lite zoom når musa er over */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.fakta h2 {
+    color: #02577a; /* Samme blåfarge som temaet */
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6; /* Bedre lesbarhet */
+}
+
+li {
+    list-style: none; /* Fjerner standard punktmerking */
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+img {
+    width: 60%; /* Tilpasser seg skjermen */
+    max-width: 500px;
+    border-radius: 14px;
+    display: block;
+    margin: 25px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* Skygge for dybde */
+    transition: 0.25s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.videreinfo {
+    width: 50%;
+    margin: 40px auto;
+    background: #ffffff;
+    color: #222;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+#link {
+    color: #02577a; /* Gjør lenker tydelige */
+    font-weight: bold;
+    text-decoration: underline;
+}

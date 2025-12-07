@@ -1,0 +1,94 @@
+<!DOCTYPE html> <!-- Forteller nettleseren at dette er et HTML5-dokument -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Sørger for at spesialtegn støttes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Gjør siden tilpasset mobil og PC -->
+    <link rel="stylesheet" href="fakta.css"> <!-- Kobler til stilarket for utseende -->
+    <title>Document</title> <!-- Viser tittel i fanen -->
+</head>
+<body>
+
+    <div class="toptekst">
+        <div class="HiTek"> 
+            <h1 id="Overskrift">IP-adresser og subnetmasker</h1> <!-- Stor overskrift på siden -->
+        </div>
+    </div>
+
+    <div class="fakta"> <!-- En seksjon med fakta -->
+        <h2>Hva er en IP-adresse?</h2>
+        <p>
+            En IP-adresse (Internet Protocol-adresse) er en unik numerisk adresse som tildeles en enhet på et datanettverk. 
+            Den brukes til å identifisere og lokalisere enheter slik at data kan sendes mellom riktig avsender og mottaker.  
+            IP-adresser kan være offentlige eller private, og enten faste (statisk) eller midlertidige (dynamiske).
+        </p>
+        <br><br>
+        <img src="ipadresse.png" alt=""> <!-- Viser et bilde om IP-adresser -->
+    </div>
+
+<div class="fakta">
+    <h2>Hvordan er IP-adresser bygd opp?</h2>
+    <p>
+        <!-- Forklarer forskjell på IPv4 og IPv6 -->
+        - <strong>IPv4:</strong> Fire tall mellom 0 og 255, separert med punktum (f.eks. 192.168.0.1). 
+        Hvert tall representerer 8 biter (en oktett) av adressen. <br>
+        - <strong>IPv6:</strong> Består av 128 biter, skrevet som åtte grupper med fire heksadesimale sifre separert med kolon (f.eks. 2001:0db8:85a3::8a2e:0370:7334).
+    </p>
+</div>
+
+<div class="fakta">
+    <h2>Hva er en subnetmaske?</h2>
+    <p>
+        <!-- Kort forklaring av subnetmaske -->
+        En subnetmaske brukes til å dele et nettverk i mindre deler, kalt subnets. 
+        Den hjelper datamaskiner med å finne ut hvilke enheter som befinner seg på samme lokale nettverk.
+    </p>
+</div>
+
+<div class="fakta">
+    <h2>Hvordan er subnetmasker bygd opp?</h2>
+    <p>
+        <!-- Enkel forklaring på hvordan bitene fungerer -->
+        En subnetmaske består av 32 biter (IPv4) som deler adressen i nettverksdel og vertsdel. 
+        Bitene med 1 representerer nettverksdelen, og bitene med 0 representerer vertsdel.
+    </p>
+</div>
+
+<div class="fakta">
+    <h2>Hvordan henger IP-adresser og subnetmasker sammen?</h2>
+    <p>
+        <!-- Forklarer forholdet mellom IP og subnet -->
+        Subnetmasken bestemmer hvilke deler av IP-adressen som identifiserer nettverket og hvilke deler som identifiserer enheten. 
+        Dette gjør det mulig for datamaskiner å vite om en annen IP-adresse er på samme lokale nettverk eller om data må sendes til en ruter.
+    </p>
+</div>
+
+<div class="fakta">
+    <h2>Eksempler på subnetmasker</h2>
+        <!-- Typiske subnetmasker og hva de brukes til -->
+        <li>255.0.0.0 – Store nettverk</li>
+        <li>255.255.0.0 – Mellomstore nettverk</li>
+        <li>255.255.255.0 – Små nettverk</li>
+</div>
+
+<div class="fakta">
+    <h2>Hvorfor er dette viktig?</h2>
+    <p>
+        <!-- Hvorfor man bør lære dette -->
+        Å forstå IP-adresser og subnetmasker hjelper med å:
+            <li>Sette opp nettverk på en korrekt måte</li>
+            <li>Holde data trygge</li>
+            <li>Sørge for at alle enheter kan kommunisere effektivt med hverandre</li>
+    </p>
+</div>
+
+<div class="videreinfo">
+    <h2>Mer informasjon</h2>
+    <p>
+        <!-- Eksterne lenker for videre lesing -->
+        Les mer på <a id="link" href="https://no.wikipedia.org/wiki/IP-adresse" target="_blank">Wikipedia – IP-adresse</a>. 
+        eller på <a id="link" href="https://en.wikipedia.org/wiki/Subnet" target="_blank">Wikipedia - Subnetmasker</a>
+    </p>
+</div>
+
+</body>
+</html>
